@@ -37,10 +37,10 @@ Blockchain Monitoring System merupakan aplikasi berbasis web yang digunakan untu
 ### Instalasi
 
 1. Clone repository:
-   ``` git clone URL_REPOSITORY ```
+   ``` git clone https://github.com/Muamar2-dev/blockchain_monitoring_system.git ```
 
 2. Masuk ke direktori proyek:
-   ``` cd blockchain_monitoring ```
+   ``` cd cd blockchain_monitoring_system ```
 
 3. Instal dependency PHP:
    ``` composer install ```
