@@ -69,8 +69,8 @@ Blockchain Monitoring System merupakan aplikasi berbasis web yang digunakan untu
     `http://127.0.0.1:8000`
 
 ## 6. Anggota Kelompok
-- Nama: [Isi sendiri]
-- NIM: [Isi sendiri]
+- Muamar Adrian Alghifari(10124165): Pengembangan fitur Authentication (register, login, logout), middleware hak akses Admin dan User, CRUD Network, pengaturan database Network, serta konfigurasi jaringan blockchain.
+- Mochamad Teghar Saputra J(10124192): Pengembangan CRUD Wallet, fitur Dashboard, Blockchain Explorer, Monitoring Transaksi, detail transaksi, riwayat transaksi, integrasi Blockchain API, dan validasi alamat wallet serta hash transaksi.
 
 ## 7. Catatan Keamanan
 - Jangan mengunggah file `.env` ke repository.
